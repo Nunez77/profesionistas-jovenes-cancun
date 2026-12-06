@@ -1,0 +1,129 @@
+anio,conjunto,trimestres,area,indicador,casos,pct,ee_pp,li90,ls90,cv_pct,gl,t_095,upm,estratos,estratos_con_una_upm,deff
+2019,todos los trimestres,4,Cancún,desocupacion,945,4.4,0.85,3.0,5.8,19.4,441,1.648,445,4,0,1.63
+2019,todos los trimestres,4,Cancún,informalidad,907,14.2,1.69,11.5,17.0,11.9,441,1.648,445,4,0,2.12
+2019,todos los trimestres,4,Cancún,fuera_dir_prof,907,41.2,2.49,37.1,45.3,6.0,441,1.648,445,4,0,2.32
+2019,todos los trimestres,4,Cancún,fuera_dir_prof_sin_div3,907,25.1,2.21,21.5,28.8,8.8,441,1.648,445,4,0,2.35
+2019,todos los trimestres,4,Nacional,desocupacion,62783,5.7,0.18,5.4,6.0,3.1,21863,1.645,22320,457,0,3.68
+2019,todos los trimestres,4,Nacional,informalidad,59208,27.3,0.42,26.6,28.0,1.5,21863,1.645,22320,457,0,5.18
+2019,todos los trimestres,4,Nacional,fuera_dir_prof,59150,41.8,0.5,41.0,42.6,1.2,21863,1.645,22320,457,0,6.08
+2019,todos los trimestres,4,Nacional,fuera_dir_prof_sin_div3,59150,28.0,0.43,27.3,28.7,1.5,21863,1.645,22320,457,0,5.5
+2019,trimestres 1 a 3,3,Cancún,desocupacion,712,4.2,0.98,2.5,5.8,23.6,432,1.648,436,4,0,1.72
+2019,trimestres 1 a 3,3,Cancún,informalidad,686,14.3,1.72,11.5,17.2,12.0,432,1.648,436,4,0,1.66
+2019,trimestres 1 a 3,3,Cancún,fuera_dir_prof,686,42.1,2.61,37.8,46.4,6.2,432,1.648,436,4,0,1.91
+2019,trimestres 1 a 3,3,Cancún,fuera_dir_prof_sin_div3,686,25.4,2.28,21.7,29.2,9.0,432,1.648,436,4,0,1.88
+2019,trimestres 1 a 3,3,Nacional,desocupacion,46890,5.8,0.2,5.4,6.1,3.5,21592,1.645,22048,456,0,3.56
+2019,trimestres 1 a 3,3,Nacional,informalidad,44166,27.4,0.46,26.6,28.1,1.7,21588,1.645,22043,455,0,4.61
+2019,trimestres 1 a 3,3,Nacional,fuera_dir_prof,44120,41.5,0.54,40.6,42.4,1.3,21588,1.645,22043,455,0,5.27
+2019,trimestres 1 a 3,3,Nacional,fuera_dir_prof_sin_div3,44120,28.0,0.46,27.2,28.8,1.7,21588,1.645,22043,455,0,4.71
+2020,todos los trimestres,3,Cancún,desocupacion,478,8.9,1.87,5.8,12.0,21.1,472,1.648,482,10,0,2.07
+2020,todos los trimestres,3,Cancún,informalidad,439,15.9,2.2,12.2,19.5,13.9,472,1.648,482,10,0,1.59
+2020,todos los trimestres,3,Cancún,fuera_dir_prof,439,42.7,3.56,36.8,48.5,8.3,472,1.648,482,10,0,2.27
+2020,todos los trimestres,3,Cancún,fuera_dir_prof_sin_div3,439,23.5,2.77,18.9,28.1,11.8,472,1.648,482,10,0,1.88
+2020,todos los trimestres,3,Nacional,desocupacion,43663,6.6,0.26,6.2,7.0,3.9,23322,1.645,24130,808,33,4.71
+2020,todos los trimestres,3,Nacional,informalidad,40969,26.8,0.6,25.8,27.8,2.2,23322,1.645,24130,808,33,7.46
+2020,todos los trimestres,3,Nacional,fuera_dir_prof,40914,42.5,0.65,41.5,43.6,1.5,23322,1.645,24130,808,33,7.07
+2020,todos los trimestres,3,Nacional,fuera_dir_prof_sin_div3,40914,28.8,0.62,27.8,29.8,2.2,23322,1.645,24130,808,33,7.69
+2020,trimestres 1 a 3,2,Cancún,desocupacion,342,7.4,1.73,4.6,10.3,23.4,426,1.648,435,9,0,1.5
+2020,trimestres 1 a 3,2,Cancún,informalidad,317,13.5,2.29,9.8,17.3,16.9,426,1.648,435,9,0,1.42
+2020,trimestres 1 a 3,2,Cancún,fuera_dir_prof,317,42.1,3.75,35.9,48.3,8.9,426,1.648,435,9,0,1.83
+2020,trimestres 1 a 3,2,Cancún,fuera_dir_prof_sin_div3,317,24.2,3.33,18.7,29.7,13.7,426,1.648,435,9,0,1.91
+2020,trimestres 1 a 3,2,Nacional,desocupacion,28720,6.3,0.29,5.9,6.8,4.5,21281,1.645,22109,828,25,4.01
+2020,trimestres 1 a 3,2,Nacional,informalidad,26987,26.9,0.67,25.8,28.0,2.5,21279,1.645,22105,826,24,6.24
+2020,trimestres 1 a 3,2,Nacional,fuera_dir_prof,26954,42.9,0.7,41.7,44.0,1.6,21279,1.645,22105,826,24,5.38
+2020,trimestres 1 a 3,2,Nacional,fuera_dir_prof_sin_div3,26954,28.7,0.67,27.6,29.8,2.3,21279,1.645,22105,826,24,5.99
+2021,todos los trimestres,4,Cancún,desocupacion,956,7.8,1.37,5.5,10.0,17.6,520,1.648,525,5,0,2.49
+2021,todos los trimestres,4,Cancún,informalidad,887,16.9,1.82,13.9,19.9,10.8,520,1.648,525,5,0,2.1
+2021,todos los trimestres,4,Cancún,fuera_dir_prof,887,50.0,2.69,45.6,54.5,5.4,520,1.648,525,5,0,2.57
+2021,todos los trimestres,4,Cancún,fuera_dir_prof_sin_div3,887,29.8,2.24,26.1,33.5,7.5,520,1.648,525,5,0,2.13
+2021,todos los trimestres,4,Nacional,desocupacion,68017,6.0,0.26,5.6,6.5,4.3,25769,1.645,26240,471,0,7.91
+2021,todos los trimestres,4,Nacional,informalidad,63969,29.0,0.54,28.1,29.9,1.9,25769,1.645,26240,471,0,9.15
+2021,todos los trimestres,4,Nacional,fuera_dir_prof,63900,42.4,0.54,41.5,43.3,1.3,25769,1.645,26240,471,0,7.54
+2021,todos los trimestres,4,Nacional,fuera_dir_prof_sin_div3,63900,29.3,0.52,28.4,30.1,1.8,25769,1.645,26240,471,0,8.36
+2021,trimestres 1 a 3,3,Cancún,desocupacion,672,8.5,1.69,5.7,11.3,19.9,470,1.648,475,5,0,2.47
+2021,trimestres 1 a 3,3,Cancún,informalidad,619,17.6,2.14,14.1,21.2,12.1,470,1.648,475,5,0,1.95
+2021,trimestres 1 a 3,3,Cancún,fuera_dir_prof,619,49.8,3.22,44.5,55.1,6.5,470,1.648,475,5,0,2.57
+2021,trimestres 1 a 3,3,Cancún,fuera_dir_prof_sin_div3,619,29.6,2.6,25.4,33.9,8.8,470,1.648,475,5,0,2.0
+2021,trimestres 1 a 3,3,Nacional,desocupacion,49495,6.4,0.33,5.8,6.9,5.2,23886,1.645,24352,466,0,8.93
+2021,trimestres 1 a 3,3,Nacional,informalidad,46460,29.1,0.66,28.0,30.2,2.3,23886,1.645,24352,466,0,9.9
+2021,trimestres 1 a 3,3,Nacional,fuera_dir_prof,46409,42.4,0.63,41.3,43.4,1.5,23886,1.645,24352,466,0,7.56
+2021,trimestres 1 a 3,3,Nacional,fuera_dir_prof_sin_div3,46409,28.9,0.61,27.9,29.9,2.1,23886,1.645,24352,466,0,8.54
+2022,todos los trimestres,4,Cancún,desocupacion,1133,3.2,0.66,2.2,4.3,20.4,490,1.648,495,5,0,1.57
+2022,todos los trimestres,4,Cancún,informalidad,1096,13.3,1.3,11.1,15.4,9.8,490,1.648,495,5,0,1.6
+2022,todos los trimestres,4,Cancún,fuera_dir_prof,1096,46.2,2.2,42.5,49.8,4.8,490,1.648,495,5,0,2.14
+2022,todos los trimestres,4,Cancún,fuera_dir_prof_sin_div3,1096,28.6,2.08,25.2,32.0,7.3,490,1.648,495,5,0,2.32
+2022,todos los trimestres,4,Nacional,desocupacion,70771,5.1,0.16,4.8,5.4,3.1,22715,1.645,23185,470,0,3.56
+2022,todos los trimestres,4,Nacional,informalidad,67105,27.9,0.44,27.1,28.6,1.6,22715,1.645,23185,470,0,6.44
+2022,todos los trimestres,4,Nacional,fuera_dir_prof,67045,42.8,0.48,42.0,43.5,1.1,22715,1.645,23185,470,0,6.28
+2022,todos los trimestres,4,Nacional,fuera_dir_prof_sin_div3,67045,30.2,0.46,29.4,30.9,1.5,22715,1.645,23185,470,0,6.69
+2022,trimestres 1 a 3,3,Cancún,desocupacion,868,3.2,0.66,2.2,4.3,20.3,466,1.648,471,5,0,1.2
+2022,trimestres 1 a 3,3,Cancún,informalidad,839,12.8,1.4,10.5,15.1,11.0,466,1.648,471,5,0,1.48
+2022,trimestres 1 a 3,3,Cancún,fuera_dir_prof,839,46.1,2.41,42.1,50.1,5.2,466,1.648,471,5,0,1.97
+2022,trimestres 1 a 3,3,Cancún,fuera_dir_prof_sin_div3,839,27.6,2.16,24.1,31.2,7.8,466,1.648,471,5,0,1.95
+2022,trimestres 1 a 3,3,Nacional,desocupacion,52993,5.2,0.18,4.9,5.5,3.4,21908,1.645,22377,469,0,3.42
+2022,trimestres 1 a 3,3,Nacional,informalidad,50160,28.0,0.46,27.3,28.8,1.7,21908,1.645,22377,469,0,5.33
+2022,trimestres 1 a 3,3,Nacional,fuera_dir_prof,50119,42.9,0.52,42.0,43.7,1.2,21908,1.645,22377,469,0,5.62
+2022,trimestres 1 a 3,3,Nacional,fuera_dir_prof_sin_div3,50119,30.4,0.5,29.6,31.2,1.6,21908,1.645,22377,469,0,5.84
+2023,todos los trimestres,4,Cancún,desocupacion,1219,2.8,0.63,1.8,3.8,22.3,491,1.648,496,5,0,1.76
+2023,todos los trimestres,4,Cancún,informalidad,1182,16.7,1.64,14.0,19.4,9.8,491,1.648,496,5,0,2.29
+2023,todos los trimestres,4,Cancún,fuera_dir_prof,1182,45.4,2.46,41.3,49.4,5.4,491,1.648,496,5,0,2.88
+2023,todos los trimestres,4,Cancún,fuera_dir_prof_sin_div3,1182,27.6,1.97,24.3,30.8,7.2,491,1.648,496,5,0,2.3
+2023,todos los trimestres,4,Nacional,desocupacion,77701,4.5,0.16,4.2,4.7,3.5,24873,1.645,25346,473,0,4.43
+2023,todos los trimestres,4,Nacional,informalidad,74286,28.2,0.43,27.5,28.9,1.5,24864,1.645,25335,471,0,6.77
+2023,todos los trimestres,4,Nacional,fuera_dir_prof,74205,42.7,0.48,42.0,43.5,1.1,24864,1.645,25335,471,0,6.87
+2023,todos los trimestres,4,Nacional,fuera_dir_prof_sin_div3,74205,30.3,0.43,29.6,31.0,1.4,24864,1.645,25335,471,0,6.35
+2023,trimestres 1 a 3,3,Cancún,desocupacion,901,2.5,0.65,1.4,3.6,25.8,456,1.648,461,5,0,1.54
+2023,trimestres 1 a 3,3,Cancún,informalidad,876,17.4,1.71,14.6,20.2,9.8,456,1.648,461,5,0,1.79
+2023,trimestres 1 a 3,3,Cancún,fuera_dir_prof,876,44.5,2.61,40.2,48.8,5.9,456,1.648,461,5,0,2.42
+2023,trimestres 1 a 3,3,Cancún,fuera_dir_prof_sin_div3,876,27.7,2.2,24.0,31.3,8.0,456,1.648,461,5,0,2.12
+2023,trimestres 1 a 3,3,Nacional,desocupacion,58417,4.6,0.18,4.3,4.9,3.9,23507,1.645,23980,473,0,4.19
+2023,trimestres 1 a 3,3,Nacional,informalidad,55824,28.3,0.45,27.5,29.0,1.6,23499,1.645,23970,471,0,5.54
+2023,trimestres 1 a 3,3,Nacional,fuera_dir_prof,55764,42.8,0.52,41.9,43.6,1.2,23499,1.645,23970,471,0,6.15
+2023,trimestres 1 a 3,3,Nacional,fuera_dir_prof_sin_div3,55764,30.3,0.46,29.6,31.1,1.5,23499,1.645,23970,471,0,5.67
+2024,todos los trimestres,4,Cancún,desocupacion,1197,2.3,0.47,1.6,3.1,19.9,676,1.647,691,15,0,1.13
+2024,todos los trimestres,4,Cancún,informalidad,1164,12.6,1.3,10.5,14.8,10.3,676,1.647,691,15,0,1.78
+2024,todos los trimestres,4,Cancún,fuera_dir_prof,1164,48.6,2.39,44.7,52.6,4.9,676,1.647,691,15,0,2.65
+2024,todos los trimestres,4,Cancún,fuera_dir_prof_sin_div3,1164,28.2,2.35,24.4,32.1,8.3,676,1.647,691,15,0,3.17
+2024,todos los trimestres,4,Nacional,desocupacion,77303,4.5,0.16,4.2,4.8,3.5,31056,1.645,32207,1151,19,4.38
+2024,todos los trimestres,4,Nacional,informalidad,73984,27.8,0.41,27.2,28.5,1.5,31048,1.645,32196,1148,18,6.17
+2024,todos los trimestres,4,Nacional,fuera_dir_prof,73883,43.6,0.49,42.8,44.5,1.1,31048,1.645,32196,1148,18,7.2
+2024,todos los trimestres,4,Nacional,fuera_dir_prof_sin_div3,73883,30.9,0.43,30.2,31.6,1.4,31048,1.645,32196,1148,18,6.54
+2024,trimestres 1 a 3,3,Cancún,desocupacion,926,1.9,0.48,1.1,2.7,25.2,585,1.647,597,12,0,1.14
+2024,trimestres 1 a 3,3,Cancún,informalidad,905,12.3,1.33,10.1,14.5,10.8,585,1.647,597,12,0,1.47
+2024,trimestres 1 a 3,3,Cancún,fuera_dir_prof,905,47.4,2.66,43.0,51.7,5.6,585,1.647,597,12,0,2.57
+2024,trimestres 1 a 3,3,Cancún,fuera_dir_prof_sin_div3,905,28.9,2.68,24.5,33.4,9.2,585,1.647,597,12,0,3.15
+2024,trimestres 1 a 3,3,Nacional,desocupacion,58513,4.4,0.17,4.1,4.7,4.0,27252,1.645,28363,1111,44,4.23
+2024,trimestres 1 a 3,3,Nacional,informalidad,56037,27.5,0.45,26.8,28.3,1.6,27236,1.645,28344,1108,44,5.69
+2024,trimestres 1 a 3,3,Nacional,fuera_dir_prof,55959,43.4,0.54,42.5,44.3,1.2,27236,1.645,28344,1108,44,6.57
+2024,trimestres 1 a 3,3,Nacional,fuera_dir_prof_sin_div3,55959,30.7,0.48,29.9,31.5,1.6,27236,1.645,28344,1108,44,6.11
+2025,todos los trimestres,4,Cancún,desocupacion,1130,3.8,0.63,2.7,4.8,16.7,541,1.648,554,13,0,1.24
+2025,todos los trimestres,4,Cancún,informalidad,1084,15.3,1.68,12.5,18.1,11.0,541,1.648,554,13,0,2.35
+2025,todos los trimestres,4,Cancún,fuera_dir_prof,1084,53.2,2.33,49.4,57.1,4.4,541,1.648,554,13,0,2.36
+2025,todos los trimestres,4,Cancún,fuera_dir_prof_sin_div3,1084,30.7,2.01,27.4,34.0,6.6,541,1.648,554,13,0,2.07
+2025,todos los trimestres,4,Nacional,desocupacion,73418,4.5,0.15,4.3,4.8,3.4,25068,1.645,26167,1099,63,4.01
+2025,todos los trimestres,4,Nacional,informalidad,70179,29.7,0.42,29.0,30.3,1.4,25066,1.645,26161,1095,61,5.98
+2025,todos los trimestres,4,Nacional,fuera_dir_prof,70022,45.5,0.47,44.8,46.3,1.0,25066,1.645,26161,1095,61,6.32
+2025,todos los trimestres,4,Nacional,fuera_dir_prof_sin_div3,70022,31.9,0.44,31.1,32.6,1.4,25066,1.645,26161,1095,61,6.17
+2025,trimestres 1 a 3,3,Cancún,desocupacion,853,3.8,0.75,2.5,5.0,20.0,531,1.648,542,11,0,1.34
+2025,trimestres 1 a 3,3,Cancún,informalidad,817,14.8,1.82,11.8,17.8,12.3,531,1.648,542,11,0,2.15
+2025,trimestres 1 a 3,3,Cancún,fuera_dir_prof,817,51.4,2.61,47.1,55.7,5.1,531,1.648,542,11,0,2.22
+2025,trimestres 1 a 3,3,Cancún,fuera_dir_prof_sin_div3,817,28.2,2.26,24.5,31.9,8.0,531,1.648,542,11,0,2.05
+2025,trimestres 1 a 3,3,Nacional,desocupacion,55044,4.6,0.18,4.3,4.9,3.9,24376,1.645,25472,1096,58,3.98
+2025,trimestres 1 a 3,3,Nacional,informalidad,52566,29.3,0.46,28.6,30.1,1.6,24371,1.645,25462,1091,56,5.41
+2025,trimestres 1 a 3,3,Nacional,fuera_dir_prof,52445,45.1,0.52,44.2,46.0,1.2,24371,1.645,25462,1091,56,5.75
+2025,trimestres 1 a 3,3,Nacional,fuera_dir_prof_sin_div3,52445,31.6,0.49,30.8,32.4,1.5,24371,1.645,25462,1091,56,5.73
+2026,todos los trimestres,3,Cancún,desocupacion,786,3.0,0.62,2.0,4.0,20.6,416,1.649,422,6,0,1.04
+2026,todos los trimestres,3,Cancún,informalidad,762,18.9,1.99,15.7,22.2,10.5,416,1.649,422,6,0,1.96
+2026,todos los trimestres,3,Cancún,fuera_dir_prof,762,54.5,2.73,50.0,59.0,5.0,416,1.649,422,6,0,2.28
+2026,todos los trimestres,3,Cancún,fuera_dir_prof_sin_div3,762,35.0,2.89,30.2,39.7,8.3,416,1.649,422,6,0,2.8
+2026,todos los trimestres,3,Nacional,desocupacion,54797,4.8,0.18,4.5,5.1,3.8,27747,1.645,28725,978,43,4.04
+2026,todos los trimestres,3,Nacional,informalidad,52246,30.2,0.44,29.5,30.9,1.5,27746,1.645,28723,977,43,4.9
+2026,todos los trimestres,3,Nacional,fuera_dir_prof,52165,46.3,0.5,45.5,47.1,1.1,27746,1.645,28723,977,43,5.18
+2026,todos los trimestres,3,Nacional,fuera_dir_prof_sin_div3,52165,32.7,0.46,31.9,33.4,1.4,27746,1.645,28723,977,43,5.09
+2026,trimestres 1 a 3,3,Cancún,desocupacion,786,3.0,0.62,2.0,4.0,20.6,416,1.649,422,6,0,1.04
+2026,trimestres 1 a 3,3,Cancún,informalidad,762,18.9,1.99,15.7,22.2,10.5,416,1.649,422,6,0,1.96
+2026,trimestres 1 a 3,3,Cancún,fuera_dir_prof,762,54.5,2.73,50.0,59.0,5.0,416,1.649,422,6,0,2.28
+2026,trimestres 1 a 3,3,Cancún,fuera_dir_prof_sin_div3,762,35.0,2.89,30.2,39.7,8.3,416,1.649,422,6,0,2.8
+2026,trimestres 1 a 3,3,Nacional,desocupacion,54797,4.8,0.18,4.5,5.1,3.8,27747,1.645,28725,978,43,4.04
+2026,trimestres 1 a 3,3,Nacional,informalidad,52246,30.2,0.44,29.5,30.9,1.5,27746,1.645,28723,977,43,4.9
+2026,trimestres 1 a 3,3,Nacional,fuera_dir_prof,52165,46.3,0.5,45.5,47.1,1.1,27746,1.645,28723,977,43,5.18
+2026,trimestres 1 a 3,3,Nacional,fuera_dir_prof_sin_div3,52165,32.7,0.46,31.9,33.4,1.4,27746,1.645,28723,977,43,5.09

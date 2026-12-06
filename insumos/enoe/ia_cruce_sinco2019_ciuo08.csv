@@ -1,0 +1,491 @@
+sinco2019,ocupacion_sinco2019,tipo_paso_2019_2011,sinco2011,ciuo08,n_ciuo08,bloque_ambiguo_tabla_2012,ciuo08_sin_puntaje_oit,niveles_oit
+1111,Altas autoridades gubernamentales y jurisdiccionales,igual,1111,1112,1,False,,Minimal Exposure
+1112,Legisladores,igual,1112,1111,1,False,,Not Exposed
+1113,Presidentes y autoridades municipales,igual,1113,1113,1,False,,Not Exposed
+1121,Presidentes y directores generales en instituciones públicas,igual,1121,1112,1,False,,Minimal Exposure
+1122,Presidentes y directores generales en instituciones y empresas privadas,igual,1122,1120,1,False,,Minimal Exposure
+1129,"Otros presidentes y directores generales, no clasificados anteriormente",igual,1129,,0,False,,
+1131,Directores de organizaciones políticas,igual,1131,1114,1,False,,Minimal Exposure
+1132,Directores de organizaciones sindicales,igual,1132,1114,1,False,,Minimal Exposure
+1133,Directores de organizaciones empresariales,igual,1133,1114,1,False,,Minimal Exposure
+1134,Directores de organizaciones agrarias,igual,1134,1114,1,False,,Minimal Exposure
+1135,Directores de organizaciones civiles y religiosas,igual,1135,1114,1,False,,Minimal Exposure
+1211,"Directores y gerentes en administración, recursos humanos y mercadotecnia",igual,1211,1212|1213|1221|1219,4,False,,Minimal Exposure|Not Exposed|Exposed: Gradient 2|Exposed: Gradient 2
+1212,"Directores y gerentes en servicios contables, financieros, banca y seguros",igual,1212,1211|1346|1219,3,True,,Minimal Exposure|Exposed: Gradient 2|Exposed: Gradient 2
+1221,"Directores y gerentes en servicios de salud, protección civil y medio ambiente",igual,1221,1342|1349,2,False,,Minimal Exposure|Minimal Exposure
+1222,Directores y gerentes en desarrollo social y económico,igual,1222,1344,1,False,,Minimal Exposure
+1223,Directores y gerentes en centros de enseñanza y capacitación,igual,1223,1345,1,False,,Minimal Exposure
+1224,"Jueces de juzgado, directores y gerentes en servicios legales y procuración de justicia",igual,1224,2612|1349,2,True,,Not Exposed|Minimal Exposure
+1225,Comandantes de las fuerzas armadas,igual,1225,0110,1,False,0110,s/p
+1226,Directores en servicios de vigilancia y seguridad,igual,1226,1439,1,False,1439,s/p
+1311,"Directores y gerentes en producción agropecuaria, silvícola y pesquera",igual,1311,1311|1312,2,False,,Minimal Exposure|Not Exposed
+1312,"Directores y gerentes en producción minera, petrolera y gas",igual,1312,1322,1,False,,Minimal Exposure
+1313,Directores y gerentes en generación y provisión de energía eléctrica y agua,igual,1313,,0,False,,
+1314,Directores y gerentes en producción manufacturera,igual,1314,1321,1,False,,Minimal Exposure
+1315,"Directores y gerentes en construcción, reparación y mantenimiento",igual,1315,1323,1,False,,Minimal Exposure
+1319,Otros directores y gerentes de área en produc-,nueva_aprox_subgrupo,1311|1312|1313|1314|1315,1311|1312|1322|1321|1323,5,False,,Minimal Exposure|Not Exposed|Minimal Exposure|Minimal Exposure|Minimal Exposure
+1321,Directores y gerentes en informática,igual,1321,1330,1,False,,Exposed: Gradient 2
+1322,Directores y gerentes en comunicación y telecomunicaciones,igual,1322,1330,1,False,,Exposed: Gradient 2
+1323,Directores y gerentes en servicios de transporte,igual,1323,1324,1,False,,Minimal Exposure
+1324,Directores y gerentes en centros de investigación y desarrollo tecnológico,igual,1324,1223,1,False,,Minimal Exposure
+1329,"Otros directores y gerentes en informática, teleco-",nueva_aprox_subgrupo,1321|1322|1323|1324,1330|1324|1223,3,False,,Exposed: Gradient 2|Minimal Exposure|Minimal Exposure
+1411,"Directores y gerentes de ventas, comercialización y alquiler",igual,1411,1420,1,False,,Exposed: Gradient 2
+1412,Directores y gerentes de restaurantes y hoteles,igual,1412,1411|1412,2,True,,Exposed: Gradient 1|Minimal Exposure
+1421,"Directores y productores artísticos de cine, teatro y afines",igual,1421,2654,1,False,,Minimal Exposure
+1422,"Directores y gerentes de museos, cines y otros establecimientos deportivos y culturales",igual,1422,1431|1341,2,True,,Minimal Exposure|Minimal Exposure
+1423,Directores y gerentes en servicios funerarios y otros servicios,igual,1423,1343|1439,2,False,1439,Minimal Exposure|s/p
+1511,"Coordinadores y jefes de área en administración, recursos humanos y mercadotecnia",igual,1511,1212|1213,2,False,,Minimal Exposure|Not Exposed
+1512,"Coordinadores y jefes de área en servicios contables, financieros, banca y seguros",igual,1512,1211|1346,2,False,,Minimal Exposure|Exposed: Gradient 2
+1521,"Coordinadores y jefes de área en servicios de salud, protección civil y medio ambiente",igual,1521,1342|1343,2,False,,Minimal Exposure|Minimal Exposure
+1522,Coordinadores y jefes de área en desarrollo social y económico,igual,1522,1344,1,False,,Minimal Exposure
+1523,Coordinadores y jefes de área en centros de enseñanza y capacitación,igual,1523,1345,1,False,,Minimal Exposure
+1524,"Coordinadores y jefes de área en servicios legales, jueces calificadores y fiscales",igual,1524,2612|1349,2,True,,Not Exposed|Minimal Exposure
+1525,"Capitanes, tenientes y jefes de área de las fuerzas armadas",igual,1525,0210,1,False,0210,s/p
+1526,Coordinadores y jefes de área en servicios de vigilancia y seguridad,igual,1526,1439,1,False,1439,s/p
+1611,"Coordinadores y jefes de área en producción agropecuaria, silvícola y pesquera",igual,1611,1311|1312,2,False,,Minimal Exposure|Not Exposed
+1612,"Coordinadores y jefes de área en producción minera, petrolera y gas",igual,1612,1322,1,False,,Minimal Exposure
+1613,Coordinadores y jefes de área en generación y provisión de energía eléctrica y agua,igual,1613,,0,False,,
+1614,Coordinadores y jefes de área en producción manufacturera,igual,1614,1321,1,False,,Minimal Exposure
+1615,"Coordinadores y jefes de área en construcción, reparación y mantenimiento",igual,1615,1323,1,False,,Minimal Exposure
+1619,"Otros coordinadores y jefes de área en producción agropecuaria, industrial, construcción y mantenimiento, no clasificados anteriormente",igual,1619,,0,False,,
+1621,Coordinadores y jefes de área en informática,igual,1621,1330,1,False,,Exposed: Gradient 2
+1622,Coordinadores y jefes de área en comunicación y telecomunicaciones,igual,1622,1330,1,False,,Exposed: Gradient 2
+1623,Coordinadores y jefes de área en servicios de transporte,igual,1623,1324,1,False,,Minimal Exposure
+1624,Coordinadores y jefes de área en centros de investigación y desarrollo tecnológico,igual,1624,1223,1,False,,Minimal Exposure
+1629,"Otros coordinadores y jefes de área en informática, telecomunicaciones, transporte y en investigación y desarrollo tecnológico, no clasificados anteriormente",igual,1629,,0,False,,
+1711,"Coordinadores y jefes de área de ventas, comercialización y alquiler",igual,1711,1221|1222|1420,3,False,,Exposed: Gradient 2|Minimal Exposure|Exposed: Gradient 2
+1712,Coordinadores y jefes de área de restaurantes y hoteles,igual,1712,1411|1412,2,False,,Exposed: Gradient 1|Minimal Exposure
+1721,"Coordinadores y jefes de área en actividades artísticas, de cine, teatro y afines",igual,1721,2654,1,False,,Minimal Exposure
+1722,"Coordinadores y jefes de área en museos, cines, deportivos y servicios culturales",igual,1722,1431,1,False,,Minimal Exposure
+1723,Coordinadores y jefes de área en servicios funerarios y otros servicios,igual,1723,1439,1,False,1439,s/p
+1999,"Otros directores, funcionarios, gerentes, coordinadores y jefes de área, no clasificados anteriormente",igual,1999,,0,False,,
+2111,Administradores y especialistas en recursos humanos y sistemas de gestión,igual,2111,2421|2422|2423|2424,4,False,,Exposed: Gradient 2|Minimal Exposure|Exposed: Gradient 2|Exposed: Gradient 2
+2112,"Especialistas y consultores en mercadotecnia, publicidad, comunicación y comercio exterior",igual,2112,2431|2432,2,False,,Exposed: Gradient 3|Exposed: Gradient 2
+2113,Especialistas en hotelería y turismo,igual,2113,2422,1,False,,Minimal Exposure
+2121,Contadores y auditores,igual,2121,2411,1,False,,Exposed: Gradient 3
+2122,Asesores y analistas en finanzas,igual,2122,2412|2413,2,True,,Exposed: Gradient 3|Exposed: Gradient 4
+2131,"Antropólogos, arqueólogos e historiadores",igual,2131,2633|2632,2,False,,Exposed: Gradient 2|Exposed: Gradient 2
+2132,Investigadores y especialistas en sociología y desarrollo social,igual,2132,2632|2164,2,False,,Exposed: Gradient 2|Minimal Exposure
+2133,Investigadores y especialistas en ciencias políticas y administración pública,igual,2133,2633,1,False,,Exposed: Gradient 2
+2134,Geógrafos,igual,2134,2632,1,False,,Exposed: Gradient 2
+2135,Abogados,igual,2135,2611|2619,2,True,,Minimal Exposure|Minimal Exposure
+2136,"Economistas, consultores e investigadores en",cambia,2123,2631,1,False,,Exposed: Gradient 3
+2141,Investigadores y especialistas en filosofía y letras (filólogos),igual,2141,2633,1,False,,Exposed: Gradient 2
+2142,Psicólogos,igual,2142,2634,1,False,,Exposed: Gradient 1
+2143,Especialistas en trabajo social,igual,2143,2635,1,False,,Not Exposed
+2144,"Especialistas en archivonomía, biblioteconomía y museografía",igual,2144,2621|2622,2,True,,Exposed: Gradient 2|Exposed: Gradient 3
+2145,"Sacerdotes, pastores y otros teólogos",igual,2145,2636,1,False,,Not Exposed
+2151,Escritores y críticos literarios,igual,2151,2641,1,False,,Exposed: Gradient 3
+2152,Periodistas y redactores,igual,2152,2642,1,False,,Exposed: Gradient 3
+2153,Traductores e intérpretes,igual,2153,2643,1,False,,Exposed: Gradient 3
+2161,Pintores,igual,2161,2651,1,False,,Not Exposed
+2162,"Dibujantes y diseñadores artísticos, ilustradores y grabadores",igual,2162,2651,1,False,,Not Exposed
+2163,Escultores,igual,2163,2651,1,False,,Not Exposed
+2164,Escenógrafos,igual,2164,,0,False,,
+2171,Compositores y arreglistas,igual,2171,2652,1,False,,Not Exposed
+2172,Músicos,igual,2172,2652,1,False,,Not Exposed
+2173,Cantantes,igual,2173,2652,1,False,,Not Exposed
+2174,Bailarines y coreógrafos,igual,2174,2653,1,False,,Not Exposed
+2175,Actores,igual,2175,2655,1,False,,Minimal Exposure
+2211,Investigadores y especialistas en física,igual,2211,2111,1,False,,Exposed: Gradient 1
+2212,"Investigadores y especialistas en matemáticas, estadística y actuaría",igual,2212,2120,1,False,,Exposed: Gradient 3
+2221,Biólogos y especialistas en ciencias del mar y oceanógrafos,igual,2221,2131,1,False,,Exposed: Gradient 2
+2222,Químicos,igual,2222,2113,1,False,,Minimal Exposure
+2223,Ecólogos y especialistas en ciencias atmosféricas,igual,2223,2112|2133,2,True,,Exposed: Gradient 3|Minimal Exposure
+2231,Agrónomos,igual,2231,2132,1,False,,Not Exposed
+2232,Veterinarios y zootecnistas,igual,2232,2250,1,False,,Not Exposed
+2233,Especialistas en forestación,igual,2233,2132,1,False,,Not Exposed
+2234,Especialistas en pesca y en acuacultura,igual,2234,2131|2133,2,True,,Exposed: Gradient 2|Minimal Exposure
+2241,Ingenieros eléctricos,igual,2241,2151,1,False,,Not Exposed
+2242,Ingenieros electrónicos,igual,2242,2152,1,False,,Exposed: Gradient 2
+2251,Ingenieros químicos,igual,2251,2145,1,False,,Minimal Exposure
+2252,Ingenieros mecánicos,igual,2252,2144,1,False,,Not Exposed
+2253,Ingenieros industriales,igual,2253,2141,1,False,,Minimal Exposure
+2254,"Ingenieros en minas, metalurgia y petróleo",igual,2254,2146,1,False,,Not Exposed
+2261,Ingenieros civiles y de la construcción,igual,2261,2142,1,False,,Not Exposed
+2262,"Ingenieros en topografía, hidrología, geología y geodesia",igual,2262,2114|2149|2165,3,True,,Minimal Exposure|Not Exposed|Exposed: Gradient 2
+2263,"Arquitectos, planificadores urbanos y del transporte",igual,2263,2161|2162|2164,3,False,,Minimal Exposure|Minimal Exposure|Minimal Exposure
+2271,Desarrolladores y analistas de software y multimedia,igual,2271,2511|2512|2513|2514|2519,5,False,,Exposed: Gradient 2|Exposed: Gradient 3|Exposed: Gradient 4|Exposed: Gradient 3|Exposed: Gradient 3
+2272,Administradores de bases de datos y redes de computadora,igual,2272,2521|2522|2523|2529,4,False,,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 2
+2281,Ingenieros en comunicaciones y telecomunicaciones,igual,2281,2153,1,False,,Exposed: Gradient 2
+2311,Supervisores e inspectores educativos,igual,2311,2351,1,False,,Exposed: Gradient 1
+2312,"Pedagogos, orientadores educativos y otros especialistas en ciencias educativas",igual,2312,2351,1,False,,Exposed: Gradient 1
+2321,Profesores universitarios y de enseñanza superior,igual,2321,2310|2320,2,False,,Minimal Exposure|Minimal Exposure
+2322,Profesores de preparatoria y equivalentes,igual,2322,2320,1,False,,Minimal Exposure
+2331,Profesores de enseñanza secundaria,igual,2331,2330,1,False,,Not Exposed
+2332,Profesores de enseñanza primaria,igual,2332,2341,1,False,,Not Exposed
+2333,Alfabetizadores,igual,2333,,0,False,,
+2334,Profesores de enseñanza bilingüe (indígena),igual,2334,,0,False,,
+2335,Profesores de enseñanza preescolar,igual,2335,2342,1,False,,Not Exposed
+2339,"Otros profesores de nivel básico, no clasificados anteriormente",igual,2339,2359,1,False,,Minimal Exposure
+2341,Profesores de personas con problemas de audición y lenguaje,igual,2341,2352,1,False,,Not Exposed
+2342,Profesores de personas con problemas de aprendizaje,igual,2342,2352,1,False,,Not Exposed
+2343,Otros profesores de enseñanza especial,igual,2343,2359,1,False,,Minimal Exposure
+2399,"Otros profesores y especialistas en docencia, no",cambia,2391,,0,False,,
+2411,Médicos generales y familiares,igual,2411,2211,1,False,,Not Exposed
+2412,Dentistas,cambia,2413,2261,1,False,,Not Exposed
+2421,Anestesiólogos,cambia,2412,2212,1,False,,Not Exposed
+2422,Cirujanos,manual,2412,2212,1,False,,Not Exposed
+2423,Ginecólogos y obstetras,manual,2412,2212,1,False,,Not Exposed
+2424,Médicos internos,manual,2412,2212,1,False,,Not Exposed
+2425,Patólogos,manual,2412,2212,1,False,,Not Exposed
+2426,Pediatras,manual,2412,2212,1,False,,Not Exposed
+2427,Psiquiatras,manual,2412,2212,1,False,,Not Exposed
+2428,Radiólogos,manual,2412,2212,1,False,,Not Exposed
+2429,Otros médicos especialistas,manual,2412|2427,2212|2264|2266,3,True,,Not Exposed|Minimal Exposure|Not Exposed
+2431,Ingenieros biomédicos,cambia,2421,,0,False,,
+2432,Optometristas,cambia,2422,2267,1,False,,Not Exposed
+2433,Nutriólogos,cambia,2423,2265,1,False,,Minimal Exposure
+2434,Profesionistas en seguridad e higiene y salud pú-,cambia,2424,2263,1,False,,Not Exposed
+2435,Profesionistas,cambia,2425,2230,1,False,,Minimal Exposure
+2436,Enfermeras y paramédicos profesionales,cambia,2426,2221,1,False,,Not Exposed
+2437,Fisioterapeutas y logopedas,cambia,2427,2264|2266,2,True,,Minimal Exposure|Not Exposed
+2438,Farmacólogos,cambia,2428,2262,1,False,,Minimal Exposure
+2511,"Auxiliares en administración, mercadotecnia, comercialización y comercio exterior",igual,2511,3323|3343,2,False,,Minimal Exposure|Exposed: Gradient 3
+2512,"Auxiliares en contabilidad, economía, finanzas y agentes de bolsa",igual,2512,3312|3313|4311|4312|4313,5,False,,Exposed: Gradient 4|Exposed: Gradient 2|Exposed: Gradient 4|Exposed: Gradient 4|Exposed: Gradient 4
+2513,Tramitadores aduanales,igual,2513,3331,1,False,,Exposed: Gradient 3
+2514,"Valuadores, subastadores y rematadores",igual,2514,3315,1,False,,Exposed: Gradient 2
+2521,Oficiales del ministerio público y detectives,igual,2521,3355,1,False,,Not Exposed
+2522,Agentes aduanales y fronterizos,igual,2522,3351,1,False,,Minimal Exposure
+2523,Agentes de recaudación tributaria y de licencias,igual,2523,3352|3354,2,True,,Exposed: Gradient 2|Exposed: Gradient 2
+2524,"Inspectores en seguridad social, de precios y otros inspectores públicos",igual,2524,3353|3359,2,False,,Exposed: Gradient 2|Minimal Exposure
+2531,Auxiliares en ciencias sociales y humanistas,cambia,2531|2512,3412|3433|4411|3312|3313|4311|4312|4313,8,False,,Minimal Exposure|Exposed: Gradient 1|Exposed: Gradient 2|Exposed: Gradient 4|Exposed: Gradient 2|Exposed: Gradient 4|Exposed: Gradient 4|Exposed: Gradient 4
+2532,Auxiliares en servicios jurídicos,igual,2532,3411|3342,2,False,,Exposed: Gradient 1|Exposed: Gradient 3
+2533,Monjas y predicadores,igual,2533,3413,1,False,,Not Exposed
+2541,Diseñadores de moda y vestuario,igual,2541,2163,1,False,,Minimal Exposure
+2542,Diseñadores industriales,igual,2542,2163,1,False,,Minimal Exposure
+2543,Diseñadores gráficos,igual,2543,2166,1,False,,Exposed: Gradient 2
+2544,"Decoradores de interiores, jardines y diversos materiales (tazas, llaveros, etcétera)",igual,2544,3432,1,False,,Minimal Exposure
+2551,"Locutores de radio, televisión y otros medios de comunicación",igual,2551,2656,1,False,,Exposed: Gradient 2
+2552,Animadores y organizadores de eventos,igual,2552,2656|3332,2,True,,Exposed: Gradient 2|Exposed: Gradient 2
+2553,"Payasos, mimos y cirqueros",igual,2553,2659,1,False,,Not Exposed
+2561,Deportistas,igual,2561,3421,1,False,,Not Exposed
+2562,Entrenadores deportivos y directores técnicos,igual,2562,3422,1,False,,Minimal Exposure
+2563,Árbitros y jueces deportivos,igual,2563,3422,1,False,,Minimal Exposure
+2611,"Auxiliares y técnicos en física, matemáticas, estadística y actuaría",igual,2611,3111|3314|4312,3,False,,Not Exposed|Exposed: Gradient 3|Exposed: Gradient 4
+2612,"Auxiliares y técnicos en ciencias biológicas, químicas y del medio ambiente",igual,2612,3111|3141,2,False,,Not Exposed|Exposed: Gradient 1
+2613,Auxiliares y técnicos en agronomía,igual,2613,3143|3142,2,False,,Not Exposed|Not Exposed
+2614,"Auxiliares y técnicos en veterinaria, pesca y forestación",igual,2614,3240,1,False,,Not Exposed
+2621,Auxiliares y técnicos industriales y químicos,igual,2621,3116,1,False,,Not Exposed
+2622,"Auxiliares y técnicos topógrafos, en hidrología y geología",igual,2622,3119,1,False,,Not Exposed
+2623,"Auxiliares y técnicos mineros, metalúrgicos y petroleros",igual,2623,3117,1,False,,Not Exposed
+2624,Auxiliares y técnicos en construcción y arquitectura,igual,2624,3112,1,False,,Not Exposed
+2625,Dibujantes técnicos,igual,2625,3118|7316,2,True,,Minimal Exposure|Not Exposed
+2630,"Supervisores de mecánicos y técnicos en mantenimiento y reparación de equipos mecánicos, vehículos de motor, instrumentos industriales y equipo de refrigeración",igual,2630,3115,1,False,,Not Exposed
+2631,Técnicos en mantenimiento y reparación de vehículos de motor,igual,2631,7231,1,False,,Not Exposed
+2632,Mecánicos en mantenimiento y reparación de vehículos de motor,igual,2632,7232,1,False,,Not Exposed
+2633,Técnicos en mantenimiento y reparación de maquinaria e instrumentos industriales,igual,2633,3115,1,False,,Not Exposed
+2634,Mecánicos en mantenimiento y reparación de maquinaria e instrumentos industriales,igual,2634,7233|7234,2,True,,Not Exposed|Not Exposed
+2635,Técnicos en mantenimiento y reparación de instrumentos de precisión y musicales,igual,2635,7311,1,False,,Not Exposed
+2636,Mecánicos en mantenimiento y reparación de instrumentos de precisión y musicales,igual,2636,7312|7222,2,True,,Not Exposed|Not Exposed
+2637,"Técnicos en la instalación, reparación y mantenimiento de equipos de refrigeración, climas y aire acondicionado",igual,2637,7127,1,False,,Not Exposed
+2638,"Mecánicos en instalación, mantenimiento y reparación de equipos de refrigeración, climas y aire acondicionado.",igual,2638,7127,1,False,,Not Exposed
+2639,"Otras ocupaciones de mecánicos y técnicos en el mantenimiento y reparación de equipos mecánicos, vehículos de motor e instrumentos industriales, no clasificados anteriormente",igual,2639,,0,False,,
+2640,"Supervisores de técnicos eléctricos, en electrónica y de equipos en telecomunicaciones y electromecánicos",igual,2640,,0,False,,
+2641,Técnicos eléctricos,igual,2641,3113|3114,2,True,,Not Exposed|Minimal Exposure
+2642,Electricistas y linieros,igual,2642,7411|7413|7421,3,False,,Not Exposed|Not Exposed|Not Exposed
+2643,"Técnicos en instalación y reparación de equipos electrónicos, telecomunicaciones y electrodoméstico (excepto equipos informáticos)",igual,2643,7421,1,False,,Not Exposed
+2644,"Trabajadores en instalación y reparación de equipos electrónicos, telecomunicaciones y electrodoméstico (excepto equipos informáticos)",igual,2644,7421,1,False,,Not Exposed
+2645,Técnicos en reparación de equipos electromecánicos,igual,2645,7412|7421,2,True,,Not Exposed|Not Exposed
+2646,Trabajadores en reparación de equipos electromecánicos,igual,2646,7412|7421,2,False,,Not Exposed|Not Exposed
+2649,"Otros técnicos eléctricos, en electrónica y de equipos en telecomunicaciones y electromecánicos, no clasificados anteriormente",igual,2649,,0,False,,
+2651,"Técnicos en la instalación y reparación de redes, equipos y en sistemas computacionales",igual,2651,3511|3512|3513|3514,4,False,,Exposed: Gradient 2|Exposed: Gradient 2|Exposed: Gradient 2|Exposed: Gradient 3
+2652,Técnicos en operaciones de equipos de radio,igual,2652,3521|3522,2,False,,Minimal Exposure|Minimal Exposure
+2653,Auxiliares y técnicos de equipos de grabación y reproducción de video,igual,2653,3521,1,False,,Minimal Exposure
+2654,"Auxiliares y técnicos de ingeniería de audio, sonido e iluminación",igual,2654,3521,1,False,,Minimal Exposure
+2655,Fotógrafos,igual,2655,3431,1,False,,Exposed: Gradient 1
+2661,Controladores de tráfico aéreo,igual,2661,3154,1,False,,Minimal Exposure
+2662,"Controladores de tráfico de otros transportes (terrestre, ferroviario y marítimo)",igual,2662,8312,1,False,,Not Exposed
+2711,Auxiliares y técnicos en pedagogía y en educación,igual,2711,,0,False,,
+2712,Instructores en estudios y capacitación artística,igual,2712,2354|2355,2,True,,Minimal Exposure|Minimal Exposure
+2713,Instructores en estudios y capacitación comercial y administrativa,igual,2713,2359|2356,2,False,,Minimal Exposure|Exposed: Gradient 2
+2714,Instructores en idiomas extranjeros,igual,2714,2353,1,False,,Minimal Exposure
+2715,Instructores y capacitadores en oficios y para el trabajo,igual,2715,2359|5165,2,True,,Minimal Exposure|Not Exposed
+2716,Profesores en educación física y deporte,igual,2716,3423,1,False,,Not Exposed
+2811,Enfermeras (técnicas),igual,2811,3221|3253,2,False,,Minimal Exposure|Not Exposed
+2812,"Técnicos en aparatos de diagnóstico, tratamiento médico, podólogos y fisioterapeutas",igual,2812,3211|3254|3255|3259,4,False,,Not Exposed|Not Exposed|Not Exposed|Minimal Exposure
+2813,Técnicos de laboratorios médicos,igual,2813,3212,1,False,,Minimal Exposure
+2814,Técnicos y asistentes farmacéuticos,igual,2814,3213,1,False,,Minimal Exposure
+2815,Técnicos de prótesis médicas y dentales,igual,2815,3214,1,False,,Not Exposed
+2816,Técnicos dietistas y nutriólogos,igual,2816,2265,1,False,,Minimal Exposure
+2817,Técnicos en medicina alternativa,igual,2817,2230,1,False,,Minimal Exposure
+2821,Auxiliares en enfermería y paramédicos,igual,2821,2240|3252|3253|3256|3344|5321|5322,7,False,,Not Exposed|Exposed: Gradient 3|Not Exposed|Exposed: Gradient 1|Exposed: Gradient 3|Not Exposed|Minimal Exposure
+2822,Auxiliares y asistentes dentales,igual,2822,3251,1,False,,Not Exposed
+2823,Auxiliares hospitalarios y de medicina,igual,2823,3258|5321,2,True,,Not Exposed|Not Exposed
+2824,Parteras,igual,2824,3222,1,False,,Not Exposed
+2825,Técnicos en seguridad en el trabajo e higiene,igual,2825,3257,1,False,,Not Exposed
+2826,"Curanderos, hierberos y hueseros",igual,2826,3230,1,False,,Not Exposed
+2827,Fumigadores y controladores de plagas,igual,2827,7544,1,False,,Not Exposed
+2991,Otros especialistas no clasificados anteriormente,igual,2991,,0,False,,
+2992,Otros técnicos no clasificados anteriormente,igual,2992,,0,False,,
+3101,"Supervisores de secretarias, capturistas, cajeros y trabajadores de control de archivo y transporte",igual,3101,3341,1,False,,Exposed: Gradient 2
+3111,Secretarias,igual,3111,3343|3344|4120,3,False,,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 3
+3112,"Taquígrafos, mecanógrafos y similares",igual,3112,4131|4414,2,False,,Exposed: Gradient 4|Exposed: Gradient 3
+3113,Capturistas de datos,igual,3113,4132,1,False,,Exposed: Gradient 4
+3114,"Operadores de máquinas de oficina (fotocopiadora, etcétera)",igual,3114,4131,1,False,,Exposed: Gradient 4
+3115,Trabajadores de apoyo en actividades administrativas diversas,igual,3115,4110,1,False,,Exposed: Gradient 4
+3121,"Cajeros, taquilleros y receptores de apuestas",igual,3121,4211|4212|5230,3,False,,Exposed: Gradient 3|Exposed: Gradient 2|Exposed: Gradient 1
+3122,"Cobradores, pagadores y prestamistas",igual,3122,4214|5112|4213,3,False,,Exposed: Gradient 2|Minimal Exposure|Exposed: Gradient 2
+3131,Trabajadores en archivo y correspondencia,igual,3131,4415,1,False,,Exposed: Gradient 1
+3132,Encargados y trabajadores en control de almacén y bodega,igual,3132,4321|4322,2,True,,Minimal Exposure|Exposed: Gradient 2
+3141,Despachadores de transporte,igual,3141,4323,1,False,,Exposed: Gradient 3
+3142,Checadores y revisores de transporte,igual,3142,5112,1,False,,Minimal Exposure
+3201,Supervisores de trabajadores que brindan y manejan información,igual,3201,3341,1,False,,Exposed: Gradient 2
+3211,Recepcionistas y trabajadores que brindan información (de forma personal),igual,3211,4224|4225|4226,3,False,,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 3
+3212,Trabajadores que brindan información por teléfono (centro de llamadas) y anunciadores,igual,3212,4222,1,False,,Exposed: Gradient 3
+3213,Telefonistas y telegrafistas,igual,3213,4223|4131,2,True,,Exposed: Gradient 3|Exposed: Gradient 4
+3221,Trabajadores en agencias de viajes,igual,3221,4221,1,False,,Exposed: Gradient 3
+3222,"Guías de turismo en museos, casinos, parques, cines y otros centros recreativos",igual,3222,5113,1,False,,Minimal Exposure
+3231,Encuestadores,igual,3231,4227,1,False,,Exposed: Gradient 3
+3232,Codificadores de información,igual,3232,4413,1,False,,Exposed: Gradient 3
+3999,"Otras secretarias, capturistas, cajeros y trabajadores que brindan información, no clasificados anteriormente",igual,3999,4416|4419|4229,3,False,,Exposed: Gradient 4|Exposed: Gradient 4|Exposed: Gradient 2
+4111,Comerciantes en establecimientos,igual,4111,5221|5211,2,False,,Exposed: Gradient 2|Exposed: Gradient 1
+4201,Encargados y supervisores de ventas de productos y de servicios financieros y de alquiler,igual,4201,5222,1,False,,Minimal Exposure
+4211,"Empleados de ventas, despachadores y dependientes en comercios",igual,4211,5223,1,False,,Exposed: Gradient 1
+4212,"Anaqueleros, acomodadores y seleccionadores de mercancías y alimentadores de máquinas expendedoras",igual,4212,5211|5245|5223,3,True,,Exposed: Gradient 1|Minimal Exposure|Exposed: Gradient 1
+4213,Vendedores por teléfono,igual,4213,5244,1,False,,Exposed: Gradient 4
+4214,Choferes vendedores,igual,4214,5223,1,False,,Exposed: Gradient 1
+4221,Agentes y representantes de ventas y consignatarios,igual,4221,2433|2434|3322|3324,4,False,,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 2|Exposed: Gradient 2
+4222,Agentes de seguros y servicios financieros (ejecutivos de cuenta),igual,4222,3321|3311|4312,3,False,,Exposed: Gradient 3|Exposed: Gradient 4|Exposed: Gradient 4
+4223,Agentes de bienes raíces,igual,4223,3334,1,False,,Minimal Exposure
+4224,Vendedores por catálogo,igual,4224,3322,1,False,,Exposed: Gradient 2
+4231,Demostradores y promotores,igual,4231,5242,1,False,,Exposed: Gradient 2
+4232,Edecanes,igual,4232,5242,1,False,,Exposed: Gradient 2
+4233,"Modelos de moda, arte y publicidad",igual,4233,5241,1,False,,Not Exposed
+4301,Supervisores en servicios de alquiler,cambia,4201,5222,1,False,,Minimal Exposure
+4311,"Trabajadores en el alquiler inmobiliario (casas, terrenos, etcétera)",igual,4311,3334,1,False,,Minimal Exposure
+4312,"Trabajadores en el alquiler de bienes muebles (loza, películas, video juegos, etcétera)",igual,4312,,0,False,,
+4999,"Otros comerciantes, empleados en ventas y agentes de ventas en establecimientos, no clasificados anteriormente",igual,4999,,0,False,,
+5101,"Supervisores en la preparación y servicio de alimentos y bebidas, así como en servicios de esparcimiento y de hotelería",igual,5101,3434|5120|5131|5132|5246,5,False,,Not Exposed|Not Exposed|Minimal Exposure|Not Exposed|Not Exposed
+5111,Cocineros,igual,5111,5120,1,False,,Not Exposed
+5112,"Fonderos, vendedores y comerciantes de comida",igual,5112,5120,1,False,,Not Exposed
+5113,Cocineros domésticos,igual,5113,5120,1,False,,Not Exposed
+5114,"Taqueros y preparadores de comida rápida, antojitos, pizzas, hot dogs, jugos, café, etcétera",igual,5114,5246|9411,2,True,,Not Exposed|Not Exposed
+5115,Cantineros,igual,5115,5132,1,False,,Not Exposed
+5116,Meseros,igual,5116,5131,1,False,,Minimal Exposure
+5119,Otros trabajadores en la preparación y servicio de,nueva_aprox_subgrupo,5111|5112|5113|5114|5115|5116,5120|5246|9411|5132|5131,5,True,,Not Exposed|Not Exposed|Not Exposed|Not Exposed|Minimal Exposure
+5201,Supervisores y encargados de trabajadores en cuidados personales y del hogar,igual,5201,,0,False,,
+5211,"Peluqueros, barberos, estilistas y peinadores",igual,5211,5141,1,False,,Not Exposed
+5212,"Maquillistas, manicuristas, pedicuristas y tatuadores",igual,5212,5142,1,False,,Not Exposed
+5213,Bañeros y masajistas,igual,5213,5142,1,False,,Not Exposed
+5221,"Cuidadores de niños, personas con discapacidad y ancianos en establecimientos",igual,5221,5311|5321|5312,3,False,,Not Exposed|Not Exposed|Not Exposed
+5222,"Cuidadores de niños, personas con discapacidad y ancianos en casas particulares",igual,5222,5311|5162,2,False,,Not Exposed|Not Exposed
+5231,Azafatas y sobrecargos,igual,5231,5111,1,False,,Not Exposed
+5241,Jardineros en establecimientos,igual,5241,6113,1,False,,Not Exposed
+5242,Jardineros en casas particulares,igual,5242,6113,1,False,,Not Exposed
+5251,"Astrólogos, adivinadores y afines",igual,5251,5161,1,False,,Minimal Exposure
+5252,Trabajadores dedicados a la prostitución,igual,5252,5169,1,False,,Not Exposed
+5253,Trabajadores en servicios funerarios,igual,5253,5163,1,False,,Not Exposed
+5254,Entrenadores de animales y ocupaciones relacionadas con el cuidado de mascotas,igual,5254,5164|6129,2,True,,Not Exposed|Not Exposed
+5299,Otros trabajadores en servicios personales no,nueva_aprox_subgrupo,,,0,False,,
+5301,Supervisores en servicios de protección y vigilancia,igual,5301,,0,False,,
+5311,Bomberos,igual,5311,5411,1,False,,Not Exposed
+5312,Policías y agentes de tránsito,igual,5312,5412,1,False,,Not Exposed
+5313,Vigilantes y guardias en establecimientos,igual,5313,5413|5414,2,True,,Not Exposed|Not Exposed
+5314,Vigilantes y porteros en casas particulares,igual,5314,5414,1,False,,Not Exposed
+5319,Otros trabajadores en servicios de protección,nueva_aprox_subgrupo,5311|5312|5313|5314,5411|5412|5413|5414,4,True,,Not Exposed|Not Exposed|Not Exposed|Not Exposed
+5401,Supervisores de las fuerzas armadas,igual,5401,0210,1,False,0210,s/p
+5411,Trabajadores de la fuerza armada aérea,igual,5411,0310,1,False,0310,s/p
+5412,Trabajadores de la fuerza armada marítima,igual,5412,0310,1,False,0310,s/p
+5413,Trabajadores de la fuerza armada terrestre,igual,5413,0310,1,False,0310,s/p
+5419,"Otros trabajadores de la Armada, Ejército y Fuer-",cambia,5999,5419,1,False,,Not Exposed
+6101,"Supervisores, encargados y capataces agropecuarios",igual,6101,,0,False,,
+6111,Trabajadores en el cultivo de maíz y/o frijol,igual,6111,6111|6114|6310,3,False,,Not Exposed|Not Exposed|Not Exposed
+6112,Trabajadores en el cultivo de hortalizas y verduras,igual,6112,6114|6310|6112,3,False,,Not Exposed|Not Exposed|Not Exposed
+6113,"Trabajadores en el cultivo de café, cacao y tabaco",igual,6113,6114|6310|6112,3,False,,Not Exposed|Not Exposed|Not Exposed
+6114,Trabajadores en el cultivo de frutales,igual,6114,6114,1,False,,Not Exposed
+6115,Trabajadores en el cultivo de flores,igual,6115,6113|6310|6111|6114,4,True,,Not Exposed|Not Exposed|Not Exposed|Not Exposed
+6116,Trabajadores en otros cultivos agrícolas,igual,6116,,0,False,,
+6117,Trabajadores en actividades de beneficio de productos agrícolas,igual,6117,,0,False,,
+6119,"Otros trabajadores en actividades agrícolas, no clasificados anteriormente",igual,6119,,0,False,,
+6121,Trabajadores en la cría de ganado bovino,igual,6121,6121|6320,2,False,,Not Exposed|Not Exposed
+6122,Trabajadores en la cría de porcinos,igual,6122,6121|6320,2,False,,Not Exposed|Not Exposed
+6123,Trabajadores en la cría avícola,igual,6123,6122|6320,2,False,,Not Exposed|Not Exposed
+6124,Trabajadores en la cría de caprinos y ovinos,igual,6124,6121|6320,2,False,,Not Exposed|Not Exposed
+6125,Trabajadores en la cría de equinos,igual,6125,6121|6320,2,False,,Not Exposed|Not Exposed
+6126,Trabajadores en la apicultura,igual,6126,6123,1,False,,Not Exposed
+6127,Trabajadores en la cría y cuidado de otro tipo de animales,igual,6127,6129,1,False,,Not Exposed
+6128,Trabajadores en actividades de beneficio de productos pecuarios,igual,6128,,0,False,,
+6129,"Otros trabajadores en actividades ganaderas y en la cría de animales, no clasificados anteriormente",igual,6129,6129,1,False,,Not Exposed
+6131,Trabajadores que combinan actividades agrícolas con ganaderas,igual,6131,6130|6330,2,False,,Not Exposed|Not Exposed
+6201,"Supervisores, encargados y capataces de trabajadores en actividades pesqueras, acuícolas, forestales, caza y similares",igual,6201,,0,False,,
+6211,Trabajadores en actividades pesqueras,igual,6211,6222|6223|6340,3,False,,Not Exposed|Not Exposed|Not Exposed
+6212,Trabajadores en actividades de acuacultura,igual,6212,6221,1,False,,Not Exposed
+6213,Trabajadores en actividades de beneficio de productos pesqueros o acuícolas,igual,6213,,0,False,,
+6221,"Taladores, trocadores, cortadores de árboles y similares",igual,6221,6210,1,False,,Not Exposed
+6222,"Caucheros, chicleros, resineros y similares",igual,6222,6210,1,False,,Not Exposed
+6223,Trabajadores en viveros e invernaderos,igual,6223,6113,1,False,,Not Exposed
+6224,"Trabajadores en actividades de plantación, reforestación y conservación de bosques",igual,6224,6210,1,False,,Not Exposed
+6225,Cortadores de leña,igual,6225,6340,1,False,,Not Exposed
+6226,"Trabajadores en actividades de recolección de plantas, hierbas y raíces no cultivadas",igual,6226,6340,1,False,,Not Exposed
+6227,Productores de carbón vegetal,igual,6227,6340|6210,2,True,,Not Exposed|Not Exposed
+6231,"Trabajadores en actividades de caza, trampería y similares",igual,6231,6224|6340,2,False,,Not Exposed|Not Exposed
+6311,Operadores de maquinaria agropecuaria y forestal,igual,6311,8341,1,False,,Not Exposed
+6999,"Otros trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca, no clasificados anteriormente",igual,6999,,0,False,,
+7101,"Supervisores de trabajadores en la extracción, albañiles y en acabados de la construcción",igual,7101,3121|3123,2,False,,Not Exposed|Not Exposed
+7111,Mineros y trabajadores en la extracción en minas de minerales metálicos,igual,7111,8111,1,False,,Not Exposed
+7112,"Trabajadores en la extracción de cantera, arcilla, arena, piedra y grava",igual,7112,8111,1,False,,Not Exposed
+7113,Dinamiteros y buzos en perforación de pozos y en la construcción,igual,7113,7541|7542,2,True,,Not Exposed|Not Exposed
+7121,"Albañiles, mamposteros y afines",igual,7121,7111|7112|7113|7114,4,False,,Not Exposed|Not Exposed|Not Exposed|Not Exposed
+7122,"Techadores (colocadores de palapas, etcétera)",igual,7122,7121,1,False,,Not Exposed
+7123,Carpinteros de obra negra,igual,7123,7115,1,False,,Not Exposed
+7131,"Yeseros, escayolistas y otros recubridores de techos y paredes",igual,7131,7123,1,False,,Not Exposed
+7132,"Instaladores de pisos, azulejos, mosaicos y baldosas",igual,7132,7122,1,False,,Not Exposed
+7133,"Instaladores de material aislante, de impermeabilización, vidrio y otros materiales",igual,7133,7124|7125,2,True,,Not Exposed|Not Exposed
+7134,"Plomeros, fontaneros e instaladores de tubería",igual,7134,7126,1,False,,Not Exposed
+7135,Pintores de brocha gorda,igual,7135,7131,1,False,,Not Exposed
+7199,Otros trabajadores relacionados con la extracción,nueva_aprox_subgrupo,,,0,False,,
+7201,Supervisores de artesanos y trabajadores en el tratamiento y elaboración de productos de metal,igual,7201,,0,False,,
+7211,"Moldeadores, torneros y troqueladores",igual,7211,7211,1,False,,Not Exposed
+7212,Soldadores y oxicortadores,igual,7212,7212,1,False,,Not Exposed
+7213,"Hojalateros, chaperos, latoneros, cobreros y pintores de metales",igual,7213,7213|7132,2,True,,Not Exposed|Not Exposed
+7214,Montadores de estructuras metálicas,igual,7214,7214|7215,2,False,,Not Exposed|Not Exposed
+7221,"Herreros, balconeros, aluminadores y forjadores",igual,7221,7221,1,False,,Not Exposed
+7222,"Cerrajeros, afiladores y pulidores de herramientas",igual,7222,7222,1,False,,Not Exposed
+7223,"Joyeros, orfebres, plateros y pulidores de metal",igual,7223,7313|7224,2,True,,Not Exposed|Not Exposed
+7299,Otros trabajadores relacionados con el tratamien-,nueva_aprox_subgrupo,,,0,False,,
+7301,"Supervisores de artesanos y trabajadores en la elaboración de productos de madera, papel, textiles y de cuero y piel",igual,7301,,0,False,,
+7311,"Carpinteros, ebanistas y cepilladores en la elaboración de productos de madera",igual,7311,7521|7317|7522|7523,4,False,,Not Exposed|Not Exposed|Not Exposed|Not Exposed
+7312,Pintores y barnizadores de madera,igual,7312,7317,1,False,,Not Exposed
+7313,"Artesanos de productos de bejuco, vara, palma, carrizo y mimbre, excepto madera",igual,7313,7317,1,False,,Not Exposed
+7321,Artesanos y trabajadores en la elaboración de productos de papel y cartón,igual,7321,7319,1,False,7319,s/p
+7322,"Impresores, linotipistas, fotograbadores y encuadernadores",igual,7322,7321|7322|7323,3,True,,Exposed: Gradient 1|Not Exposed|Not Exposed
+7323,Reveladores e impresores de fotografías,igual,7323,8132,1,False,,Not Exposed
+7331,Trabajadores en la preparación de fibras e hilados,igual,7331,7318,1,False,,Not Exposed
+7332,Tejedores de fibras,igual,7332,7318,1,False,,Not Exposed
+7341,"Sastres y modistos, costureras y confecciona-",cambia,7341|7352,7531|7533|7535,3,True,,Not Exposed|Not Exposed|Not Exposed
+7342,Artesanos y confeccionadores de productos texti-,cambia,7342|7352,7318|7531|7535,3,True,,Not Exposed|Not Exposed|Not Exposed
+7343,Bordadores y deshiladores,igual,7343,7533,1,False,,Not Exposed
+7344,Patronistas de productos textiles,igual,7344,7532,1,False,,Not Exposed
+7351,Tapiceros,igual,7351,7534,1,False,,Not Exposed
+7352,"Peleteros, cortadores, curtidores y teñidores de cuero, piel y similares",igual,7352,7535|7531,2,True,,Not Exposed|Not Exposed
+7353,Zapateros artesanales,igual,7353,7536,1,False,,Not Exposed
+7399,Otros trabajadores relacionados con la elabora-,nueva_aprox_subgrupo,,,0,False,,
+7401,"Supervisores de artesanos y trabajadores en la elaboración de productos de hule, caucho, plásticos y de sustancias químicas",igual,7401,3122|7543,2,False,,Minimal Exposure|Minimal Exposure
+7411,"Trabajadores en la elaboración y reparación de productos de hule, caucho, plásticos y vulcanización de neumáticos",igual,7411,8141|8142,2,False,,Not Exposed|Not Exposed
+7412,Trabajadores en la elaboración de sustancias y compuestos químicos,igual,7412,8131,1,False,,Not Exposed
+7501,"Supervisores de trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco",igual,7501,,0,False,,
+7511,"Trabajadores en la elaboración de productos de carne, pescado y sus derivados",igual,7511,7511,1,False,,Not Exposed
+7512,Trabajadores en la elaboración de productos lácteos,igual,7512,7513,1,False,,Not Exposed
+7513,"Trabajadores en la elaboración de pan, tortilla, repostería, y otros productos de cereales y harinas",igual,7513,7512,1,False,,Not Exposed
+7514,Trabajadores en la elaboración de productos a base de frutas y verduras,igual,7514,7514,1,False,,Not Exposed
+7515,"Trabajadores en la elaboración de productos a base de azúcar, chocolate, confitería y tabaco",igual,7515,7512|7516,2,True,,Not Exposed|Not Exposed
+7516,"Trabajadores en la elaboración de aceites, grasas, sal y especias",igual,7516,7514,1,False,,Not Exposed
+7517,Trabajadores en la elaboración de bebidas alcohólicas y no alcohólicas,igual,7517,7514,1,False,,Not Exposed
+7518,Trabajadores en la elaboración de productos de,cambia,7515,7512|7516,2,True,,Not Exposed|Not Exposed
+7599,Otros trabajadores relacionados con la elaboración,nueva_aprox_subgrupo,,,0,False,,
+7601,"Supervisores de artesanos y trabajadores en la elaboración de productos de cerámica, vidrio, azulejo y similares",igual,7601,,0,False,,
+7611,Alfareros y trabajadores ceramistas,igual,7611,7314,1,False,,Not Exposed
+7612,"Trabajadores en la elaboración de productos de cemento, cal, yeso, azulejo, piedra y ladrilleros",igual,7612,7314,1,False,,Not Exposed
+7613,Trabajadores del vidrio y similares,igual,7613,7315,1,False,,Not Exposed
+7614,"Trabajadores en la elaboración de productos de hueso, concha, coral y similares",igual,7614,7319,1,False,7319,s/p
+7999,"Otros trabajadores artesanales, no clasificados anteriormente",igual,7999,7549,1,False,,Not Exposed
+8101,Supervisores de operadores de maquinaria industrial,igual,8101,3122,1,False,,Minimal Exposure
+8111,Operadores de máquinas y equipos para la extracción y beneficio en minas y canteras,igual,8111,8112,1,False,,Not Exposed
+8112,Operadores de máquinas y equipos para la extracción en pozos petroleros,igual,8112,8113,1,False,,Not Exposed
+8113,"Operadores de máquinas y equipos para la captación, bombeo y distribución de agua",igual,8113,8113,1,False,,Not Exposed
+8114,Operadores de equipos portátiles especializados para la construcción,igual,8114,8342,1,False,,Not Exposed
+8121,"Operadores de hornos metalúrgicos, coladores y laminadores y operadores de máquinas trefiladoras y estiradoras de metales",igual,8121,3135|8121,2,False,,Minimal Exposure|Not Exposed
+8122,"Operadores de máquinas pulidoras, galvanizadoras y recubridoras de metal",igual,8122,8122,1,False,,Not Exposed
+8123,"Operadores de máquinas que cortan, perforan, doblan, troquelan, sueldan, etc., piezas y productos metálicos",igual,8123,8121,1,False,,Not Exposed
+8131,Operadores de máquinas para la elaboración de productos químicos,igual,8131,3133|8131|8183,3,False,,Not Exposed|Not Exposed|Not Exposed
+8132,Operadores de máquinas para la elaboración de productos farmacéuticos y cosméticos,igual,8132,3133|8183,2,False,,Not Exposed|Not Exposed
+8133,Operadores de máquinas para la elaboración y ensamble de productos de plástico y hule,igual,8133,8141|8142|8183,3,False,,Not Exposed|Not Exposed|Not Exposed
+8134,Operadores de máquinas para el tratamiento de agua,igual,8134,3132,1,False,,Not Exposed
+8135,Operadores de máquinas y equipos para la refinación del petróleo y gas,igual,8135,3134,1,False,,Not Exposed
+8141,Operadores de máquinas para el tratamiento de la madera y elaboración de aglomerados y triplay,igual,8141,8172,1,False,,Not Exposed
+8142,"Operadores de máquinas para la elaboración de productos de madera, bejuco, mimbre y similares",igual,8142,7523|8183,2,True,,Not Exposed|Not Exposed
+8143,"Operadores de máquinas en la elaboración de celulosa, papel y similares",igual,8143,8171|8183,2,False,,Minimal Exposure|Not Exposed
+8144,Operadores de máquinas para la impresión y encuadernación,igual,8144,8143,1,False,,Not Exposed
+8145,Operadores de máquinas para la elaboración de productos a base de papel y cartón,igual,8145,8143,1,False,,Not Exposed
+8151,Operadores de máquinas y equipos de hilar y bobinar fibras textiles naturales y sintéticas,igual,8151,8151|8183,2,False,,Not Exposed|Not Exposed
+8152,"Operadores de máquinas para fabricar tejidos de punto, telas y alfombras",igual,8152,8152|8183,2,False,,Not Exposed|Not Exposed
+8153,"Operadores de máquinas de costura, bordado y de corte para la confección de productos textiles y prendas de vestir",igual,8153,8153|8183,2,False,,Not Exposed|Not Exposed
+8154,Operadores de máquinas en el tratamiento del,cambia,8154|8155,8155|8156|8183|8154|8157,5,False,,Not Exposed|Not Exposed|Not Exposed|Not Exposed|Not Exposed
+8155,"Operadores de máquinas de lavado, blanqueo, teñido, estampado, afelpado, planchado y acabado de productos textiles, cuero, piel y similares",igual,8155,8154|8157,2,False,,Not Exposed|Not Exposed
+8161,"Operadores de máquinas en la elaboración de alimentos, aceites, grasas, sal y especias",igual,8161,8160|8183,2,False,,Not Exposed|Not Exposed
+8162,Operadores de máquinas en la elaboración de tabaco,igual,8162,8160|8183,2,False,,Not Exposed|Not Exposed
+8163,Operadores de máquinas en la elaboración de bebidas alcohólicas y no alcohólicas,igual,8163,8160|8183,2,False,,Not Exposed|Not Exposed
+8171,"Operadores de máquinas en la elaboración de cemento, cal, yeso y productos de cemento",igual,8171,8114|8183,2,False,,Not Exposed|Not Exposed
+8172,"Operadores de máquinas en la elaboración de productos de cerámica, mosaico, azulejo y similares",igual,8172,8181|8183,2,False,,Not Exposed|Not Exposed
+8173,Operadores de máquinas en la elaboración de vidrio y productos de vidrio y similares,igual,8173,8181|8183,2,False,,Not Exposed|Not Exposed
+8181,Operadores de máquinas e instalaciones para la generación de energía,igual,8181,3131|8182,2,False,,Not Exposed|Not Exposed
+8199,"Otros operadores de instalaciones y maquinaria fija industrial, no clasificados anteriormente",igual,8199,3139,1,False,3139,s/p
+8201,"Supervisores en procesos de ensamblado y montaje de maquinaria, herramientas y productos metálicos y electrónicos",igual,8201,3122|7543,2,False,,Minimal Exposure|Minimal Exposure
+8211,"Ensambladores y montadores de herramientas, maquinaria, equipos y productos metálicos",igual,8211,8211,1,False,,Minimal Exposure
+8212,Ensambladores y montadores de partes eléctricas y electrónicas,igual,8212,8212,1,False,,Minimal Exposure
+8301,Supervisores de conductores de transporte y de maquinaria móvil,igual,8301,,0,False,,
+8311,Pilotos de aviación,igual,8311,3153,1,False,,Not Exposed
+8321,Capitanes y conductores de transporte marítimo,igual,8321,3152,1,False,,Not Exposed
+8322,Oficiales y marineros de cubierta y prácticos,igual,8322,3152|8350,2,True,,Not Exposed|Not Exposed
+8323,Oficiales maquinistas de transporte marítimo,igual,8323,3151,1,False,,Not Exposed
+8324,"Conductores de pequeñas embarcaciones (lanchas, botes, trajineras, etcétera)",igual,8324,8350,1,False,,Not Exposed
+8331,"Conductores de transporte en vías férreas (tren, metro y tren ligero)",igual,8331,8311,1,False,,Not Exposed
+8341,"Conductores de camiones, camionetas y automóviles de carga",igual,8341,8332,1,False,,Minimal Exposure
+8342,"Conductores de autobuses, camiones, camionetas, taxis y automóviles de pasajeros",igual,8342,8331|8322,2,True,,Not Exposed|Exposed: Gradient 1
+8343,Choferes en casas particulares,igual,8343,8322,1,False,,Exposed: Gradient 1
+8344,Conductores de motocicleta,igual,8344,8321,1,False,,Minimal Exposure
+8349,"Otros conductores de transporte terrestre con motor, no clasificados anteriormente",igual,8349,,0,False,,
+8351,Conductores de maquinaria móvil para la construcción y minería,igual,8351,8342,1,False,,Not Exposed
+8352,"Conductores de maquinaria móvil para el movimiento de mercancías en fábricas, puertos, comercios, etcétera",igual,8352,8343|8344,2,True,,Not Exposed|Not Exposed
+8999,"Otros operadores de maquinaria industrial, ensambladores y conductores de transporte, no clasificados anteriormente",igual,8999,8189|8219,2,False,8189,s/p|Minimal Exposure
+9111,Trabajadores de apoyo en actividades agrícolas,igual,9111,9211,1,False,,Not Exposed
+9112,Trabajadores de apoyo en actividades ganaderas,igual,9112,9212,1,False,,Not Exposed
+9113,Trabajadores de apoyo que realizan actividades agrícolas y ganaderas,igual,9113,9213,1,False,,Not Exposed
+9121,Trabajadores de apoyo en actividades silvícolas y forestales,igual,9121,9215,1,False,,Not Exposed
+9122,Trabajadores de apoyo en actividades de acuicultura y pesca,igual,9122,9216,1,False,,Not Exposed
+9123,Trabajadores de apoyo en actividades de caza y captura,igual,9123,9216,1,False,,Not Exposed
+9124,Recolectores de leña y acarreadores de agua,igual,9124,9624,1,False,,Not Exposed
+9211,Trabajadores de apoyo en la minería,igual,9211,9311,1,False,,Not Exposed
+9212,Trabajadores de apoyo en la extracción,igual,9212,9311,1,False,,Not Exposed
+9213,Ayudantes de dinamiteros y de buzos en perfora-,nueva_aprox_subgrupo,9211|9212,9311,1,False,,Not Exposed
+9221,Trabajadores de apoyo en la construcción,igual,9221,9313,1,False,,Not Exposed
+9222,Trabajadores de apoyo en plomería e instalación de tuberías,igual,9222,9312|9313,2,True,,Not Exposed|Not Exposed
+9231,"Trabajadores de apoyo en la elaboración, reparación y mantenimiento mecánico de equipos, maquinaria y productos de metal y de precisión",igual,9231,9321|9329,2,False,,Not Exposed|Not Exposed
+9232,"Trabajadores de apoyo en la industria eléctrica, electrónica y comunicaciones",igual,9232,9321|9329,2,False,,Not Exposed|Not Exposed
+9233,"Trabajadores de apoyo en la industria química, petroquímica y plásticos",igual,9233,9321|9329,2,False,,Not Exposed|Not Exposed
+9234,"Trabajadores de apoyo en la industria de la madera, papel y cartón",igual,9234,9321|9329,2,False,,Not Exposed|Not Exposed
+9235,Trabajadores de apoyo en la industria textil y del zapato,igual,9235,9321|9329,2,False,,Not Exposed|Not Exposed
+9236,"Trabajadores de apoyo en la industria de alimentos, bebidas y productos de tabaco",igual,9236,9321|9329,2,False,,Not Exposed|Not Exposed
+9237,"Trabajadores de apoyo en la industria de la cerámica, vidrio y similares",igual,9237,9321,1,False,,Not Exposed
+9239,"Trabajadores de apoyo en la industria, no clasificados anteriormente",igual,9239,9329,1,False,,Not Exposed
+9311,Ayudantes de conductores de transporte terrestre con motor,igual,9311,8332|8331|8322,3,False,,Minimal Exposure|Not Exposed|Exposed: Gradient 1
+9312,Ayudantes de conductores de transporte en vías férreas,igual,9312,8312,1,False,,Not Exposed
+9321,Conductores de vehículos de transporte en bicicleta,igual,9321,9331,1,False,,Not Exposed
+9322,"Conductores de transporte de tracción animal (carretas, arrieros, etcétera)",igual,9322,9332,1,False,,Not Exposed
+9331,Cargadores,igual,9331,9333,1,False,,Not Exposed
+9332,Cargadores por propina,igual,9332,9334|9333,2,True,,Not Exposed|Not Exposed
+9411,Ayudantes en la preparación de alimentos,igual,9411,9412,1,False,,Not Exposed
+9511,Vendedores ambulantes de periódicos y lotería,igual,9511,9520,1,False,,Not Exposed
+9512,Vendedores ambulantes de artículos diversos (excluyendo los de venta de alimentos),igual,9512,5243|9520,2,True,,Exposed: Gradient 2|Not Exposed
+9521,Preparadores y vendedores ambulantes de alimentos,igual,9521,5212,1,False,,Not Exposed
+9599,Otros vendedores ambulantes no clasificados an-,nueva_aprox_subgrupo,,,0,False,,
+9601,"Supervisores en limpieza, amas de llaves, mayordomos y en estacionamientos",igual,9601,5151|5152,2,False,,Not Exposed|Not Exposed
+9611,Trabajadores domésticos,igual,9611,9111,1,False,,Not Exposed
+9621,Barrenderos y trabajadores de limpieza (excepto en hoteles y restaurantes),igual,9621,9613|9123|7133|9129,4,False,,Not Exposed|Not Exposed|Not Exposed|Not Exposed
+9622,Recamaristas y camaristas,igual,9622,9112,1,False,,Not Exposed
+9623,Mozos de hotel y restaurante,igual,9623,9112,1,False,,Not Exposed
+9624,Limpiadores de calzado,igual,9624,9510,1,False,,Not Exposed
+9631,Lavadores de vehículos en establecimientos,igual,9631,9122,1,False,,Not Exposed
+9632,Lavadores de vehículos en vía pública,igual,9632,9510,1,False,,Not Exposed
+9633,Cuidadores y acomodadores de autos en estacionamientos,igual,9633,5414|5169,2,True,,Not Exposed|Not Exposed
+9634,Cuidadores de autos por propina,igual,9634,,0,False,,
+9641,Lavanderos en establecimientos,igual,9641,8157,1,False,,Not Exposed
+9642,Planchadores y tintoreros en establecimientos,igual,9642,9121,1,False,,Not Exposed
+9643,Lavanderos y planchadores domésticos,igual,9643,9121,1,False,,Not Exposed
+9651,Ayudantes de jardineros,igual,9651,9214,1,False,,Not Exposed
+9661,Recolectores de basura y material reciclable,igual,9661,9611,1,False,,Not Exposed
+9662,Clasificadores de desechos,igual,9662,9612,1,False,,Not Exposed
+9663,Recolectores de otros materiales,igual,9663,9622,1,False,,Not Exposed
+9664,Recolectores de otros materiales,cambia,9663,9622,1,False,,Not Exposed
+9711,"Trabajadores de paquetería, maleteros y botones de hotel",igual,9711,9621,1,False,,Exposed: Gradient 1
+9712,Empacadores de objetos y mercancías,igual,9712,9621,1,False,,Exposed: Gradient 1
+9713,"Trabajadores de apoyo a la realización de espectáculos, deportes y en parques de diversiones",igual,9713,9621,1,False,,Exposed: Gradient 1
+9721,Carteros (a pie y en bicicleta),igual,9721,4412,1,False,,Exposed: Gradient 2
+9722,Repartidores de mensajería (a pie y en bicicleta) y mandaderos,igual,9722,9621,1,False,,Exposed: Gradient 1
+9723,Repartidores de mercancías (a pie y en bicicleta),igual,9723,9621,1,False,,Exposed: Gradient 1
+9731,Lecturistas de medidores,igual,9731,9623,1,False,,Exposed: Gradient 1
+9732,Recolectores de dinero,igual,9732,9623,1,False,,Exposed: Gradient 1
+9733,Elevadoristas y ascensoristas,igual,9733,,0,False,,
+9899,"Otros trabajadores en actividades elementales y de apoyo, no clasificados anteriormente",igual,9899,9629,1,False,,Minimal Exposure
+9999,Ocupaciones no especificadas,igual,9999,,0,False,,
